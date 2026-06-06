@@ -1,0 +1,245 @@
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:tahoma;
+
+}
+
+body{
+
+background-image:
+
+url("images/photo_2026-06-06_03-19-42.jpg");
+
+background-size:cover;
+
+
+background-attachment:fixed;
+
+color:white;
+
+
+}
+
+nav{
+
+display:flex;
+
+justify-content:
+space-between;
+
+align-items:center;
+
+padding:20px;
+
+background:#111827;
+
+}
+
+nav ul{
+
+display:flex;
+
+gap:20px;
+
+list-style:none;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+header{
+
+text-align:center;
+
+padding:50px;
+
+}
+
+header h1{
+
+font-size:45px;
+
+margin-bottom:10px;
+
+}
+
+#search{
+
+width:90%;
+
+max-width:600px;
+
+padding:15px;
+
+border:none;
+
+border-radius:10px;
+
+margin-top:20px;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fill,minmax(250px,1fr));
+
+gap:20px;
+
+padding:20px;
+
+}
+
+.card{
+
+background:#1e293b;
+
+padding:20px;
+
+border-radius:15px;
+
+}
+
+.card h3{
+
+margin-bottom:10px;
+
+color:gold;
+
+}
+
+.card button{
+
+width:100%;
+
+padding:10px;
+
+margin-top:10px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+background:gold;
+
+}
+
+audio{
+
+position:fixed;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+}
+.dark{
+
+background:#000;
+
+color:white;
+
+}
+
+.dark nav{
+
+background:#1c1a1aae;
+
+}
+
+.dark .card{
+
+background:#222;
+
+}
+
+.dark input{
+
+background:#333;
+
+color:white;
+
+.dark{
+background:#111;
+color:white;
+}
+
+.dark .card{
+background:#222;
+color:white;
+}
+
+.dark nav{
+background:#000;
+}
+
+.dark input{
+background:#333;
+color:white;
+border:1px solid #555;
+}
+
+#darkBtn{
+padding:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+.home{
+background:
+linear-gradient(
+rgba(0,0,0,0.5),
+rgba(0,0,0,0.5)
+),
+url("images/photo_2026-06-06_03-19-42.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+}
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .card{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark nav{
+    background:#000;
+}
+.card button{
+    width: 150px;
+    padding: 10px;
+    margin: 15px auto;
+    display: block;
+    border: none;
+    border-radius: 10px;
+    background: gold;
+    cursor: pointer;
+}
+#search{
+    display: none;
+}
+}

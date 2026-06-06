@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>التسبيح</title>
+
+<style>
+
+body{
+
+background:#0f172a;
+
+color:white;
+
+text-align:center;
+
+padding-top:100px;
+
+font-family:tahoma;
+
+}
+
+button{
+
+padding:20px;
+
+font-size:25px;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+}
+
+#counter{
+
+font-size:80px;
+
+margin:30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+<body>
+
+<nav class="navbar">
+
+<a href="index.html">الرئيسية•</a>
+
+<a href="surah.html">السور•</a>
+
+<a href="reader.html">القراء•</a>
+
+
+
+<a href="azkar.html">الأذكار•</a>
+
+
+
+
+</nav>
+<h1>
+📿 السبحة الإلكترونية
+</h1>
+
+<div id="counter">
+
+0
+
+</div>
+
+<button onclick="add()">
+
+سبحان الله
+
+</button>
+
+<script>
+
+let count=0;
+
+function add(){
+
+count++;
+
+document
+.getElementById(
+"counter"
+)
+
+.innerHTML
+
+=
+
+count;
+
+}
+
+</script>
+
+</body>
+
+</html>
